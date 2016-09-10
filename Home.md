@@ -1,1 +1,2 @@
+#The hardware connections to the Beaglebone Black
 ![](http://www.bram-vanleeuwen.nl/Beaglebone/Oled//Oled Display SPI 74HC595 Hardware connections.jpg)![](http://www.bram-vanleeuwen.nl/Beaglebone/Oled/# Oled Display SPI 74HC595 Hardware connections.jpg) 
